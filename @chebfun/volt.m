@@ -53,7 +53,10 @@ function F = volt_col(k, v, onevar)
     opt1 = {'resampling', 'off', 'splitting', 'on', 'blowup', 'off', ...
         'vscale', normv};
 
+    k;  % access to workround Octave issue https://savannah.gnu.org/bugs/?48086
     function out = int(x)
+        k;  % access to workround Octave issue https://savannah.gnu.org/bugs/?48086
+        v;  % access to workround Octave issue https://savannah.gnu.org/bugs/?48086
         if ( x == dom(1) )
             out = 0;
         elseif ( x == dom(end) )
